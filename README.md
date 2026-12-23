@@ -5,7 +5,8 @@ served with GitHub Pages. Start at `v1/index.json`.
 
 Each session directory holds `manifest.json` (timing, events, track),
 `positions.bin.gz` (car positions and gaps on a fixed 4 Hz clock) and
-`telemetry/{driver}.bin.gz`. The binary layout is documented in the
+`telemetry/{driver}.bin.gz`. `laps.json`, beside the sessions, has every
+driver's best qualifying lap. The binary layout is documented in the
 replay format module of the app repository.
 
 ## Licence
